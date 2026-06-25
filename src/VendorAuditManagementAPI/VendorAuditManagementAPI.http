@@ -1,0 +1,11 @@
+@VendorAuditManagementAPI_HostAddress = http://localhost:5080
+
+### Set the value below after generating a demo JWT.
+@VendorAuditManagementAPIToken = <paste-jwt-here>
+
+GET {{VendorAuditManagementAPI_HostAddress}}/api/vendors
+Authorization: Bearer {{VendorAuditManagementAPIToken}}
+Accept: application/json
+
+###
+
